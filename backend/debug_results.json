@@ -1,0 +1,152 @@
+{
+  "exams": [
+    {
+      "id": 1,
+      "exam_name": "SEM",
+      "selected_blocks": "[1]"
+    },
+    {
+      "id": 2,
+      "exam_name": "SEM",
+      "selected_blocks": "[1]"
+    },
+    {
+      "id": 3,
+      "exam_name": "SEM",
+      "selected_blocks": "[3]"
+    },
+    {
+      "id": 4,
+      "exam_name": "POS",
+      "selected_blocks": "[4]"
+    },
+    {
+      "id": 5,
+      "exam_name": "SM",
+      "selected_blocks": "[5]"
+    },
+    {
+      "id": 6,
+      "exam_name": "AI",
+      "selected_blocks": "[5,2,3]"
+    },
+    {
+      "id": 7,
+      "exam_name": "PP",
+      "selected_blocks": "[4,5,1]"
+    },
+    {
+      "id": 8,
+      "exam_name": "IV",
+      "selected_blocks": "[3,4]"
+    }
+  ],
+  "blocks": [
+    {
+      "id": 1,
+      "block_name": "Block A",
+      "created_at": "2026-02-07T11:57:59.000Z"
+    },
+    {
+      "id": 2,
+      "block_name": "Block B",
+      "created_at": "2026-02-07T11:58:06.000Z"
+    },
+    {
+      "id": 3,
+      "block_name": "Block C",
+      "created_at": "2026-02-07T12:08:17.000Z"
+    },
+    {
+      "id": 4,
+      "block_name": "Block D",
+      "created_at": "2026-02-07T12:08:43.000Z"
+    },
+    {
+      "id": 5,
+      "block_name": "Block E",
+      "created_at": "2026-02-07T12:08:51.000Z"
+    }
+  ],
+  "rooms": [
+    {
+      "id": 1,
+      "block_id": 1,
+      "room_number": "FF-10",
+      "rows": 6,
+      "columns": 3,
+      "total_seats": 18,
+      "students_per_bench": 2,
+      "is_active": 1,
+      "created_at": "2026-02-07T11:59:00.000Z"
+    },
+    {
+      "id": 2,
+      "block_id": 1,
+      "room_number": "FF-12",
+      "rows": 6,
+      "columns": 3,
+      "total_seats": 18,
+      "students_per_bench": 2,
+      "is_active": 1,
+      "created_at": "2026-02-07T12:09:20.000Z"
+    },
+    {
+      "id": 3,
+      "block_id": 2,
+      "room_number": "FF-9",
+      "rows": 10,
+      "columns": 4,
+      "total_seats": 40,
+      "students_per_bench": 2,
+      "is_active": 1,
+      "created_at": "2026-02-07T12:10:19.000Z"
+    },
+    {
+      "id": 4,
+      "block_id": 5,
+      "room_number": "GF-2",
+      "rows": 7,
+      "columns": 4,
+      "total_seats": 28,
+      "students_per_bench": 2,
+      "is_active": 1,
+      "created_at": "2026-02-07T14:24:01.000Z"
+    },
+    {
+      "id": 5,
+      "block_id": 4,
+      "room_number": "SF-3",
+      "rows": 6,
+      "columns": 3,
+      "total_seats": 18,
+      "students_per_bench": 2,
+      "is_active": 1,
+      "created_at": "2026-02-07T19:31:24.000Z"
+    },
+    {
+      "id": 6,
+      "block_id": 3,
+      "room_number": "SF-6",
+      "rows": 7,
+      "columns": 3,
+      "total_seats": 42,
+      "students_per_bench": 2,
+      "is_active": 1,
+      "created_at": "2026-02-07T22:41:13.000Z"
+    },
+    {
+      "id": 7,
+      "block_id": 4,
+      "room_number": "GF-7",
+      "rows": 7,
+      "columns": 3,
+      "total_seats": 63,
+      "students_per_bench": 3,
+      "is_active": 1,
+      "created_at": "2026-02-07T23:10:26.000Z"
+    }
+  ],
+  "studentCount": 67,
+  "seatCount": 268
+}

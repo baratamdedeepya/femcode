@@ -1,0 +1,28 @@
+{
+  "name": "examseat-backend",
+  "version": "1.0.0",
+  "description": "Backend API for ExamSeat Pro - Exam Seating Arrangement System",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "nodemon server.js"
+  },
+  "keywords": [
+    "exam",
+    "seating",
+    "arrangement",
+    "education"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "body-parser": "^1.20.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "mysql2": "^3.6.5"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.11"
+  }
+}

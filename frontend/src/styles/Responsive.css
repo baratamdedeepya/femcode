@@ -1,0 +1,101 @@
+/* Responsive Mobile Utilities for ExamSeat Pro */
+
+@media (max-width: 768px) {
+
+    /* Page Content Adjustment */
+    .page-wrapper {
+        margin-left: 0 !important;
+        padding: 1.5rem !important;
+        width: 100% !important;
+        overflow-x: hidden;
+    }
+
+    /* Headers */
+    .page-header-flex {
+        flex-direction: column !important;
+        align-items: flex-start !important;
+        gap: 1.5rem !important;
+    }
+
+    .page-header-flex>div {
+        width: 100%;
+    }
+
+    /* Controls Stack */
+    .controls-stack {
+        flex-direction: column !important;
+        width: 100%;
+        gap: 1rem !important;
+    }
+
+    .controls-stack>div,
+    .controls-stack>button {
+        width: 100% !important;
+    }
+
+    /* Sidebar Mobile State */
+    .sidebar-container {
+        transform: translateX(-100%);
+        transition: transform 0.3s ease-in-out;
+        z-index: 1000;
+    }
+
+    .sidebar-container.open {
+        transform: translateX(0);
+        box-shadow: 5px 0 15px rgba(0, 0, 0, 0.1);
+    }
+
+    /* Mobile Overlay */
+    .mobile-overlay {
+        position: fixed;
+        top: 0;
+        left: 0;
+        right: 0;
+        bottom: 0;
+        background: rgba(0, 0, 0, 0.5);
+        z-index: 999;
+        display: block;
+        animation: fadeIn 0.2s ease-out;
+    }
+
+    /* Mobile Menu Toggle Button */
+    .mobile-menu-toggle {
+        display: flex !important;
+        position: absolute;
+        top: 1.5rem;
+        right: 1.5rem;
+        z-index: 100;
+        background: white;
+        padding: 0.5rem;
+        border-radius: 8px;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+        border: 1px solid #e2e8f0;
+    }
+
+    /* Table Scroll */
+    .overflow-scroll-mobile {
+        overflow-x: auto;
+        -webkit-overflow-scrolling: touch;
+    }
+
+    /* Grid Adjustments */
+    .grid-stack-mobile {
+        grid-template-columns: 1fr !important;
+    }
+
+    /* SeatGrid specific */
+    .seat-grid-container {
+        padding: 1rem !important;
+    }
+
+    /* Room Card Grid */
+    .room-card-grid {
+        grid-template-columns: 1fr !important;
+        gap: 1.5rem !important;
+    }
+}
+
+/* Base styles for new classes (Desktop defaults) */
+.mobile-menu-toggle {
+    display: none;
+}
